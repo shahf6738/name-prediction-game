@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Name Predictor - 2025</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="background-gradient"></div>
+
+    <div class="container">
+      <!-- Hero Section -->
+      <header class="hero">
+        <h1 class="title">
+          <span class="title-icon">🎯</span>
+          Name Predictor
+        </h1>
+        <p class="subtitle">Think of a name, and I'll read your mind!</p>
+      </header>
+
+      <!-- Step 1: Name Length -->
+      <section class="card fade-in">
+        <div class="card-header">
+          <h2>Step 1: Name Length</h2>
+        </div>
+        <div class="card-body">
+          <p class="instruction">
+            How many letters are in the name you're thinking of?
+          </p>
+          <div class="input-group">
+            <input
+              type="number"
+              id="field"
+              class="input-field"
+              placeholder="Enter length"
+              min="1"
+              max="26"
+            />
+            <button id="len" class="btn btn-primary">
+              <span>Continue</span>
+              <span class="btn-arrow">→</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 2: First Table -->
+      <section class="card fade-in">
+        <div class="card-header">
+          <h2>Step 2: Select Columns</h2>
+        </div>
+        <div class="card-body">
+          <p class="instruction">
+            Click on each column number where you find the letters of your name
+            (in order)
+          </p>
+          <p class="counter" id="counter1">
+            Selected: <span id="count1">0</span> / <span id="total1">0</span>
+          </p>
+
+          <div class="table-wrapper">
+            <table class="letter-table">
+              <thead>
+                <tr class="column-header">
+                  <th>
+                    <button class="part1 column-btn" data-col="0">0</button>
+                  </th>
+                  <th>
+                    <button class="part1 column-btn" data-col="1">1</button>
+                  </th>
+                  <th>
+                    <button class="part1 column-btn" data-col="2">2</button>
+                  </th>
+                  <th>
+                    <button class="part1 column-btn" data-col="3">3</button>
+                  </th>
+                  <th>
+                    <button class="part1 column-btn" data-col="4">4</button>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>A</td>
+                  <td>B</td>
+                  <td>C</td>
+                  <td>D</td>
+                  <td>E</td>
+                </tr>
+                <tr>
+                  <td>F</td>
+                  <td>G</td>
+                  <td>H</td>
+                  <td>I</td>
+                  <td>J</td>
+                </tr>
+                <tr>
+                  <td>K</td>
+                  <td>L</td>
+                  <td>M</td>
+                  <td>N</td>
+                  <td>O</td>
+                </tr>
+                <tr>
+                  <td>P</td>
+                  <td>Q</td>
+                  <td>R</td>
+                  <td>S</td>
+                  <td>T</td>
+                </tr>
+                <tr>
+                  <td>U</td>
+                  <td>V</td>
+                  <td>W</td>
+                  <td>X</td>
+                  <td>Y</td>
+                </tr>
+                <tr>
+                  <td>Z</td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 3: Second Table -->
+      <section class="card fade-in">
+        <div class="card-header">
+          <h2>Step 3: Confirm Positions</h2>
+        </div>
+        <div class="card-body">
+          <p class="instruction">
+            Click column numbers again to confirm letter positions
+          </p>
+          <p class="counter" id="counter2">
+            Selected: <span id="count2">0</span> / <span id="total2">0</span>
+          </p>
+
+          <div class="table-wrapper">
+            <table class="letter-table">
+              <thead>
+                <tr class="column-header">
+                  <th>
+                    <button class="part2 column-btn" data-col="0">0</button>
+                  </th>
+                  <th>
+                    <button class="part2 column-btn" data-col="1">1</button>
+                  </th>
+                  <th>
+                    <button class="part2 column-btn" data-col="2">2</button>
+                  </th>
+                  <th>
+                    <button class="part2 column-btn" data-col="3">3</button>
+                  </th>
+                  <th>
+                    <button class="part2 column-btn" data-col="4">4</button>
+                  </th>
+                  <th>
+                    <button class="part2 column-btn" data-col="5">5</button>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>A</td>
+                  <td>F</td>
+                  <td>K</td>
+                  <td>P</td>
+                  <td>U</td>
+                  <td>Z</td>
+                </tr>
+                <tr>
+                  <td>B</td>
+                  <td>G</td>
+                  <td>L</td>
+                  <td>Q</td>
+                  <td>V</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>C</td>
+                  <td>H</td>
+                  <td>M</td>
+                  <td>R</td>
+                  <td>W</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>D</td>
+                  <td>I</td>
+                  <td>N</td>
+                  <td>S</td>
+                  <td>X</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>E</td>
+                  <td>J</td>
+                  <td>O</td>
+                  <td>T</td>
+                  <td>Y</td>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Result Section -->
+      <section class="card fade-in result-card">
+        <div class="card-body">
+          <p class="instruction">Ready to see the magic?</p>
+          <button id="result" class="btn btn-success">
+            <span>Reveal Name</span>
+            <span class="btn-icon">✨</span>
+          </button>
+
+          <div id="screen" class="result-display"></div>
+
+          <button id="refresh" class="btn btn-danger">
+            <span>Try Again</span>
+            <span class="btn-icon">🔄</span>
+          </button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>Made with ❤️ in 2025</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
